@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /demo-he.html
+Disallow: /demo-en.html
+Disallow: /demo-fr.html
 
 Sitemap: https://talsal.github.io/playlist-viewer/sitemap.xml
